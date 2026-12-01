@@ -1,4 +1,4 @@
-ARG BASE_IMAGE=registry.access.redhat.com/ubi8/ubi@sha256:44f19e308462e9152cb26d641fc0ce5bf6cbdab3cd101367aed67573eb2cf20e
+ARG BASE_IMAGE=registry.access.redhat.com/ubi8/ubi@sha256:a5aa7d35f420bc5cc1a6db1987d62b60c054f836cf59ea1262e1b30fb960364e
 
 FROM ${BASE_IMAGE} AS builder
 
