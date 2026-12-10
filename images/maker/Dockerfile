@@ -3,7 +3,7 @@
 
 ARG DOCKER_IMAGE=docker.io/library/docker:29.10.1-dind@sha256:637dfe00c0d4978768f4037864ecf8cb35f7a7ca6125f588fda21846f324141f
 ARG CRANE_IMAGE=gcr.io/go-containerregistry/crane:latest@sha256:73527aa7a2a87503a7a3b7139f826ee6daf15a87c3344ea05228a38fbaa0883f
-ARG ALPINE_BASE_IMAGE=docker.io/library/alpine:3.24.4@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+ARG ALPINE_BASE_IMAGE=docker.io/library/alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
 ARG GOLANG_IMAGE=docker.io/library/golang:1.27.5@sha256:6db9523eb7ed8157357b9730693b4f860d7b087b22b3beda68c31f222a90f3c4
 
 FROM ${DOCKER_IMAGE} AS docker-dist
